@@ -1,4 +1,4 @@
-Among the optional sensors of AIoT Auto Vi II, the class that can obtain Thhermopile sensor information
+Among the optional sensors of AIoT Auto Vi II, the class that can obtain Thermopile sensor information
 
 ------------------
 ## Class Thermopile
