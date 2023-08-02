@@ -1,7 +1,7 @@
-Classes that can obtain IRThermopile Sensor(Optional) information of AIoT SerBot G
+Among the optional sensors of AIoT Auto Vi II, the class that can obtain Thhermopile sensor information
 
 ------------------
-## Class IRThermopile
+## Class Thermopile
 
 
 * **Initialization**
@@ -15,7 +15,7 @@ Classes that can obtain IRThermopile Sensor(Optional) information of AIoT SerBot
 
 * **Methods**
 
-&nbsp;&nbsp;&nbsp;&nbsp;`read()` : return IRThermopile sensor temperature value.  
+&nbsp;&nbsp;&nbsp;&nbsp;`read()` : return Thermopile sensor temperature value.  
 <br/>
 
 &nbsp;&nbsp;&nbsp;&nbsp;`callback(func,repeat=1,param=None)` : set callback  
@@ -31,8 +31,8 @@ Classes that can obtain IRThermopile Sensor(Optional) information of AIoT SerBot
 
 * **Example**
 ~~~python
-from pop.IRThermopile import IRThermopile
-ir = IRThermopile()
+from pop.Thermopile import Thermopile
+ir = Thermopile()
 print(ir.read())
 
 ~~~
