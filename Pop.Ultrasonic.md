@@ -15,7 +15,7 @@ Ultrasonic
 
 * **Methods**
 
-&nbsp;&nbsp;&nbsp;&nbsp;`read()` : return Ultrasonic value as 'Ultrasonic_front0, Ultrasonic_front1, Ultrasonic_rear0, Ultrasonic_rear1'. unit is 'cm'. 
+&nbsp;&nbsp;&nbsp;&nbsp;`read()` : return Ultrasonic value as 'Front_L, Front_R, Rear_L, Rear_R'. unit is 'cm'. 
 <br/>
 
 &nbsp;&nbsp;&nbsp;&nbsp;`callback(func,repeat=1,param=None)` : set callback  
