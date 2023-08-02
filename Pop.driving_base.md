@@ -15,17 +15,11 @@ Pop.driving_base
 
 * **Methods**
 
-&nbsp;&nbsp;&nbsp;&nbsp;`move(angle, speed=None)` : CAN communication based motion command.  
+&nbsp;&nbsp;&nbsp;&nbsp;`move(speed=None, cm=None)` : CAN communication based motion command.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`angle` : angle of motion of an object  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`speed` : speed of motion of an object  
-<br/>
-
-&nbsp;&nbsp;&nbsp;&nbsp;`rotate(speed=None)` : Method to rotate in place   
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`speed` : moving speed, 0 ~ 100   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`cm` : Distance designation movement, unit is cm
 <br/>
 
 &nbsp;&nbsp;&nbsp;&nbsp;`stop()` : stop object movement    
