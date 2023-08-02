@@ -1,12 +1,12 @@
 Among the optional sensors of AIoT Auto Vi II, the class that can obtain Pir sensor information 
 
 ------------------
-## Class Pir
+## Class Switch
 
 
 * **Initialization**
 
-&nbsp;&nbsp;&nbsp;&nbsp;`Pir(dev='can0',bitrate=500000)` : Pir object.  
+&nbsp;&nbsp;&nbsp;&nbsp;`Switch(dev='can0',bitrate=500000)` : Switch object.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`dev` : Can device. Default 'can0'.  
@@ -15,7 +15,7 @@ Among the optional sensors of AIoT Auto Vi II, the class that can obtain Pir sen
 
 * **Methods**
 
-&nbsp;&nbsp;&nbsp;&nbsp;`read(scale,pitch,duration=0)` : Return pir sensor value. 0 means non detect. 1 means detect.  
+&nbsp;&nbsp;&nbsp;&nbsp;`read()` : return switch 1~4 value. 0 means non press. 1 means pressed.  
 <br/>
 
 &nbsp;&nbsp;&nbsp;&nbsp;`callback(func,repeat=1,param=None)` : set callback  
@@ -31,9 +31,9 @@ Among the optional sensors of AIoT Auto Vi II, the class that can obtain Pir sen
 
 * **Example**
 ~~~python
-from pop.Pir import Pir  
+from pop.Switch import Switch  
 
-pir = Pir()
-print(pir.read())
+sw = Switch()
+print(sw.read())
 ~~~
 
