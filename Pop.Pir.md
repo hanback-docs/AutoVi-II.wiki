@@ -1,4 +1,4 @@
-Pir  
+Among the optional sensors of AIoT Auto Vi II, the class that can obtain Pir sensor information 
 
 ------------------
 ## Class Pir
